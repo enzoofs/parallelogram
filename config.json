@@ -1,0 +1,9 @@
+{
+  "monitors": {
+    "DP-1": ["~/wallpapers/main"],
+    "HDMI-A-1": ["~/wallpapers/second"]
+  },
+  "thumbnail_size": [560, 315],
+  "use_ollama": false,
+  "ollama_model": "gemma3:4b"
+}

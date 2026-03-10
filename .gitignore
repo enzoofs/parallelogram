@@ -1,0 +1,7 @@
+data/thumbnails/
+data/wallpapers.json
+data/fetcher_state.json
+data/repos/
+__pycache__/
+*.pyc
+.env
